@@ -1,0 +1,19 @@
+{
+  "name": "random-words",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "creating random words",
+  "main": "quiz1.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "words"
+  ],
+  "author": "faeze",
+  "license": "ISC",
+  "dependencies": {
+    "moment": "^2.30.1",
+    "random-words": "^2.0.1"
+  }
+}
