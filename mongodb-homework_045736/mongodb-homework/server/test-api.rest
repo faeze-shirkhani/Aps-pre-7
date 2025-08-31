@@ -1,0 +1,16 @@
+# GET http://localhost:3000/member
+# POST http://localhost:3000/member
+# Content-Type: application/json
+
+# {
+#     "name": "faeze",
+#     "age": 20,
+#     "gender" : "female",
+#     "exp" : 2,
+#     "type" : "part time",
+#     "qualification": "master"
+# }
+
+
+DELETE  http://localhost:3000/member/68b30b9e8d02e1509d2aa989
+
