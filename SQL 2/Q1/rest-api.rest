@@ -1,0 +1,50 @@
+# POST http://localhost:3000/users
+# Content-Type: application/json
+
+# {
+#     "username" : "im-ali",
+#     "age": 20
+# }
+
+# POST http://localhost:3000/posts
+# Content-Type: application/json
+
+# {
+#     "title" : "faeze's first post",
+#     "content": "hello everyone",
+#     "user_id" : 1
+# }
+
+
+# put  http://localhost:3000/users/4
+# Content-Type: application/json
+
+# {
+#     "username" : "melika",
+#     "email" : "meli@gamil.com",
+#     "age" : 22
+# }
+
+# GET   http://localhost:3000/users
+# GET   http://localhost:3000/posts
+# put  http://localhost:3000/posts/11
+# Content-Type: application/json
+
+# {
+#     "title" : "melika's first post"
+# }
+
+
+
+# GET http://localhost:3000/posts/users/4/posts
+
+# GET http://localhost:3000/users/1/updatePost
+
+
+# post  http://localhost:3000/posts/users/4/posts
+# Content-Type: application/json
+
+# {
+#     "title" : "melika's second post",
+#     "content" : "a picture with my family😍"
+# }
