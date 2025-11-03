@@ -1,0 +1,17 @@
+.add-to-card {
+  padding: 6px 0 !important;
+  min-width: 35px !important;
+  height: 35px;
+  margin-right: 10px !important;
+  border-radius: 50% !important;
+  box-shadow: 0 4px 4px #00000026;
+
+}
+
+.add-to-card:hover > * {
+  color: #1b1b1bcf;
+}
+
+.add-to-card:hover {
+  background-color: #0000 !important;
+}

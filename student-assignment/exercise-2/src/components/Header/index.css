@@ -1,0 +1,30 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+.hero {
+  height: 650px;
+  background-image: url(../material/hero-bg.jpg);
+  background-position: left;
+  background-size: cover;
+  background-repeat: no-repeat;
+  border-bottom-right-radius: 80px;
+  border-bottom-left-radius: 80px;
+}
+
+.header > section {
+  height: 100%;
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.shop-btn {
+  background-color: #fc5f5f !important;
+}
+.nav-bar li .link{
+  color: black;
+}
+.nav-bar li .link:hover{
+  color: #fc5f5f !important;
+  cursor: pointer;
+}
